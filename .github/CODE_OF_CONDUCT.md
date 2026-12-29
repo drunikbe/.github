@@ -34,7 +34,7 @@ This Code of Merit applies to all repositories, issues, pull requests, discussio
 
 13. Where clauses conflict, clauses 8 and 11–12, governing law, and platform policy take precedence over the operational clauses (5, 6, 7, 10). Technical merit is never a justification for conduct prohibited by clauses 8, 11, or 12.
 
-14. Report violations privately to contact@drunik.be. Include links and relevant context. Reports about a managing member may be sent to any other managing member.
+14. Report violations privately to hello@drunik.be. Include links and relevant context. Reports about a managing member may be sent to any other managing member.
 
 15. Managing members address violations proportionally, ordinarily escalating: (1) private reminder, (2) public warning citing the clause, (3) temporary mute or lock, or rejection of the contribution, (4) removal from role, (5) ban. Credible threats, illegal conduct, or platform abuse may skip steps. A managing member who is the subject of a report is recused from deciding it; the remaining managing members decide.
 
